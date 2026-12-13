@@ -1,0 +1,21 @@
+# Terraform state & cache
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Variable files with sensitive values
+*.tfvars
+!*.tfvars.example
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

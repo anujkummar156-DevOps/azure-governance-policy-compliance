@@ -1,0 +1,4 @@
+org_prefix        = "acme"
+allowed_locations = ["centralindia", "southindia"]
+allowed_vm_skus   = ["Standard_B2ms", "Standard_D2s_v5", "Standard_D4s_v5"]
+mandatory_tags    = ["CostCenter", "Owner", "Environment", "Criticality"]
